@@ -1,1 +1,2 @@
-Welcome to the react-native-inline-calendar wiki!
+react-native-inline-calendar wiki
+
